@@ -37,10 +37,5 @@
             <td style="padding: 12px; border: 1px solid #ddd;">139</td>
             <td style="padding: 12px; border: 1px solid #ddd;">178</td>
         </tr>
-        <tr>
-            <td style="padding: 12px; border: 1px solid #ddd;"><strong>Reducción de carga</strong></td>
-            <td style="padding: 12px; border: 1px solid #ddd; color: #28a745;"><strong>-39 MB (-21.9%)</strong></td>
-            <td style="padding: 12px; border: 1px solid #ddd;">Base referencial</td>
-        </tr>
     </tbody>
 </table>
